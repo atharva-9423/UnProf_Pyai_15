@@ -61,6 +61,14 @@ When a user submits a search query via the frontend:
 
 ---
 
+## 📸 Screenshots
+
+![Search Results UI](screenshot1.png)
+
+![Vector Index Stats](screenshot2.png)
+
+---
+
 ## 🚀 Running the Application
 
 To run the application locally, start both the backend and frontend servers in separate terminals:
